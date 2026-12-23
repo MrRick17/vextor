@@ -133,6 +133,7 @@ h2{font-size:1.05rem;font-weight:600;color:var(--mu);margin-bottom:18px;text-ali
 button.cd:hover{transform:translateY(-3px) scale(1.03)}
 .cd span{font-size:.85rem;color:var(--mu)}
 .cd b{align-self:flex-end;font-size:.9rem;font-weight:700;white-space:nowrap;max-width:100%}
+.cd b em{font-style:normal}
 .cd b .short{display:none}
 .cd.off{opacity:0;border:0;pointer-events:none}
 .cd.win{background:color-mix(in oklab,var(--profit) calc(var(--i)*55%),transparent)}

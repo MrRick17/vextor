@@ -33,6 +33,7 @@
       <button class="nav on" data-tab="dashboard" aria-label="Dashboard"><span class="ico"><i class="fa-solid fa-chart-pie"></i></span><span class="nt">Dashboard</span></button>
       <button class="nav" data-tab="calendario" aria-label="Calendario"><span class="ico"><i class="fa-solid fa-calendar-day"></i></span><span class="nt">Calendario</span></button>
       <button class="nav" data-tab="trades" aria-label="Trades"><span class="ico"><i class="fa-solid fa-list"></i></span><span class="nt">Trades</span></button>
+      <button class="nav" data-tab="backtesting" aria-label="Backtesting"><span class="ico"><i class="fa-solid fa-flask"></i></span><span class="nt">Backtesting</span></button>
       <button class="nav act" data-open="modal-trade" aria-label="Nuevo trade"><span class="ico"><i class="fa-solid fa-plus"></i></span><span class="nt">Nuevo trade</span></button>
     </nav>
   </div>
@@ -71,6 +72,14 @@
       <div class="bar"><h2>Historial</h2><div class="bar-r"><span id="chip"></span><button class="gbtn" id="csv"><i class="fa-solid fa-download"></i> CSV</button></div></div>
       <div class="tw"><table id="tbl"></table></div>
     </div>
+  </section>
+
+  <section id="v-backtesting" class="view">
+    <div class="glass card" style="margin-bottom:14px">
+      <div class="bar"><h2>Sesiones de práctica</h2><div class="bar-r"><button type="button" class="btn" onclick="window.open('http://127.0.0.1:3000','_blank','noopener')"><i class="fa-solid fa-flask"></i> Abrir backtesting</button></div></div>
+      <p>No cuentan en tu PnL, meta ni calendario.</p>
+    </div>
+    <div id="bt-list"></div>
   </section>
 </div></main>
 
@@ -156,5 +165,6 @@
 
 <div id="toasts" aria-live="polite"></div>
 <script type="module" src="diario.js"></script>
+<script type="module" src="sesiones.js"></script>
 </body>
 </html>
